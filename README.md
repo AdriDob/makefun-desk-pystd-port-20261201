@@ -61,3 +61,9 @@ Linking a GitHub account to your make.fun account is optional: an accepted file 
 repository under the contributor's GitHub identity once one is linked, and without it your credit still counts and its
 file waits until you link one. A pull request is read only from a GitHub account linked to your make.fun account, and
 a linked account that hides the link on its profile is leased no unit.
+
+## This entry
+
+Entrant wallet: `H7RA5LDFSCaqbRWW1aXDMEGvVUahdqAA9n9DLvdMymDM` (`.makefun/owner.json`).
+Repository: https://github.com/AdriDob/makefun-desk-pystd-port-20261201
+Round: Python standard library desk round, Tuesday 1 December 2026 (168 hours).
