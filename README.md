@@ -1,3 +1,7 @@
+[![make.fun · desk-pystd-port-20261201](https://make.fun/badge/desk-pystd-port-20261201.svg)](https://make.fun/bounty/desk-pystd-port-20261201?utm_source=github&utm_medium=readme&utm_campaign=desk-pystd-port-20261201)
+[![rank](https://make.fun/badge/desk-pystd-port-20261201/AdriDob/makefun-desk-pystd-port-20261201/rank.svg)](https://make.fun/bounty/desk-pystd-port-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-pystd-port-20261201)
+[![reward](https://make.fun/badge/desk-pystd-port-20261201/AdriDob/makefun-desk-pystd-port-20261201/reward.svg)](https://make.fun/bounty/desk-pystd-port-20261201?utm_source=github&utm_medium=readme&utm_campaign=desk-pystd-port-20261201)
+
 # The Python standard library desk: a round's entry
 
 This is the whole entry for a round of the Python standard library desk on make.fun: one file, `DESK.json`, naming
